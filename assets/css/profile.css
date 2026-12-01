@@ -62,12 +62,12 @@ nav a { padding: 8px 0; }
 .section-heading > span { display: block; color: var(--muted); font-family: Georgia, serif; font-size: 11px; margin-top: 4px; }
 .entry { display: grid; grid-template-columns: 126px minmax(0, 1fr); gap: 18px; }
 .entry + .entry { margin-top: 25px; }
-.date { font-size: 11px; color: var(--muted); padding-top: 2px; }
-.entry h3 { font-size: 14px; font-weight: 500; line-height: 1.85; }
-.entry div > p { color: var(--muted); font-size: 12px; margin-top: 3px; }
-.work-entry h4 { font-weight: 400; font-size: 14px; line-height: 1.65; }
+.date { font-size: 13px; color: var(--muted); padding-top: 2px; }
+.entry h3 { font-size: 16px; font-weight: 500; line-height: 1.85; }
+.entry div > p { color: var(--muted); font-size: 15px; margin-top: 3px; }
+.work-entry h4 { font-weight: 400; font-size: 16px; line-height: 1.65; }
 .work-entry + .work-entry { margin-top: 22px; }
-.more-link { display: inline-block; font-size: 11px; color: var(--muted); margin-top: 24px; margin-left: 144px; }
+.more-link { display: inline-block; font-size: 13px; color: var(--muted); margin-top: 24px; margin-left: 144px; }
 /* Keep the education chronology visible without adding emphasis elsewhere. */
 .education-timeline .entry {
   display: block;
@@ -91,7 +91,7 @@ nav a { padding: 8px 0; }
 .education-timeline .date { padding-top: 0; margin-bottom: 5px; }
 .thesis a { border-bottom: 1px solid #d7d5cb; }
 .thesis a:hover { color: var(--accent); }
-.thesis span { font-size: 10px; margin-left: 4px; white-space: nowrap; }
+.thesis span { font-size: 12px; margin-left: 4px; white-space: nowrap; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 22px 0 28px; border-top: 1px solid var(--line); font-size: 10px; color: var(--muted); }
 .diary-door { color: inherit; }
 @media (max-width: 760px) {
@@ -169,7 +169,7 @@ nav a { padding: 8px 0; }
   .study-content h2 { font-size: 16px; }
 }
 
-.paper-citation { font-size: 14px; line-height: 1.85; padding-left: 1.4em; text-indent: -1.4em; }
+.paper-citation { font-size: 15px; line-height: 1.85; padding-left: 1.4em; text-indent: -1.4em; }
 
 /* Diary uses the same frame as the public pages, with a quiet reading column. */
 .diary-index-page, .diary-article { max-width: 780px; margin: 0 auto; }
