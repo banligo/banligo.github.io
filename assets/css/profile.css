@@ -26,8 +26,6 @@ h1, h2, h3, h4, p { margin: 0; }
   min-height: 88px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
   border-bottom: 1px solid var(--line);
 }
 .wordmark { display: flex; align-items: center; gap: 9px; font-size: 14px; }
@@ -89,6 +87,14 @@ nav a { padding: 8px 0; }
 .education-timeline .entry + .entry { margin-top: 0; }
 .education-timeline .entry:last-child { padding-bottom: 0; }
 .education-timeline .date { padding-top: 0; margin-bottom: 5px; }
+.education-location {
+  display: inline-block;
+  margin-inline-start: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  white-space: nowrap;
+}
 .thesis a { border-bottom: 1px solid #d7d5cb; }
 .thesis a:hover { color: var(--accent); }
 .thesis span { font-size: 12px; margin-left: 4px; white-space: nowrap; }
@@ -102,7 +108,7 @@ nav a { padding: 8px 0; }
 }
 @media (max-width: 520px) {
   .wrap { width: calc(100% - 40px); }
-  .site-header { min-height: 74px; gap: 14px; }
+  .site-header { min-height: 74px; }
   nav { gap: 15px; font-size: 11px; }
   .wordmark { font-size: 13px; gap: 6px; }
   .wordmark svg { width: 25px; height: 25px; }
@@ -118,7 +124,6 @@ nav a { padding: 8px 0; }
   .entry + .entry { margin-top: 20px; }
 }
 @media (max-width: 360px) {
-  .site-header { flex-wrap: wrap; padding: 15px 0; gap: 8px; }
   nav { width: 100%; justify-content: space-between; }
   .intro h1 span { display: block; margin: 5px 0 0; }
 }
@@ -142,9 +147,9 @@ nav a { padding: 8px 0; }
   display: inline-block;
   margin: 2px 0 2px 5px;
   padding: 1px 8px;
-  border: 1px solid #b8c8d6;
+  border: 1px solid #d7e0e5;
   border-radius: 5px;
-  background: #edf3f8;
+  background: #f2f5f6;
   color: #285579;
   font-size: 11px;
   font-weight: 600;
@@ -154,8 +159,8 @@ nav a { padding: 8px 0; }
   transition: background .15s, border-color .15s;
 }
 .study-content a[href$=".pdf"]:hover, .document-link:hover {
-  background: #dceaf5;
-  border-color: #6286a4;
+  background: #e7eff4;
+  border-color: #abc0cf;
 }
 .study-content a[href$=".pdf"]:focus-visible, .document-link:focus-visible {
   outline: 2px solid #285579;
