@@ -1,4 +1,16 @@
 ---
-layout: archive
+title: 归档
+layout: profile
 permalink: /archive.html
 ---
+<div class="diary-index-page">
+  <header class="page-heading">
+    <h1>归档</h1>
+    <a href="{{ '/' | relative_url }}">返回主页</a>
+  </header>
+  <ul class="archive-list">
+    {% for post in site.diary reversed %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</div>

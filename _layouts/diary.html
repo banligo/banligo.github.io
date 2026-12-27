@@ -3,7 +3,10 @@ layout: profile
 ---
 <article class="diary-article">
   <header class="diary-heading">
-    <a class="back-link" href="{{ '/diary/' | relative_url }}">← 日记目录</a>
+    <nav aria-label="上级页面">
+      <a href="{{ '/' | relative_url }}">主页</a>
+      <a href="{{ '/diary/' | relative_url }}">日记目录</a>
+    </nav>
     <h1>{{ page.title | escape }}</h1>
   </header>
   <details class="diary-toc" hidden>

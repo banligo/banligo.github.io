@@ -4,11 +4,11 @@ Yingqiu 的个人网站，使用 Jekyll 构建。
 
 ## 个人主页
 
-- `index.html`：板栗标识、姓名与研究关键词、邮箱、教育背景、奖项资助及学术成果；中文标题为主。
-- `_includes/study-content.md`：学习、论文、会议和报告记录，修改这里会更新独立的 `/study/` 页面。
-- `_data/navigation.yml`：Diary 等文章页的导航；主页与 Study 共用 `_layouts/profile.html` 中的导航。
-- `assets/css/profile.css`：主页、Study、日记共用的视觉样式。
-- `_sass/custom.scss`：旧版归档等遗留页面的样式，日记已不再使用。
+- 在 `index.html` 维护个人简介、联系方式、学术成果、教育背景、奖项与项目经历。
+- 在 `_includes/selected-paper.html` 更新首页和学习页共用的论文题目、作者、期刊及 DOI。
+- 在 `_includes/study-content.md` 维护 `/study/` 的学位论文、课程笔记、会议和讨论会记录。
+- 首页、学习页、日记、归档和 404 页面共用 `_layouts/profile.html` 和 `assets/css/profile.css`。
+- 首页的打印样式在 `assets/css/profile.css` 的 `@media print` 中。
 - `/study/` 为详细学习与研究记录；`/about.html` 跳转到首页个人介绍。
 - `assets/documents/CV-贺迎秋.pdf`：公开简历；替换同名文件即可更新。
 - `/seamshift/`：几何迷宫（Geometry Maze），十五关机关、道路拼图与拓扑解谜游戏，入口位于首页“实习与项目经历”；开发、测试和数学规则见 [游戏说明](README-SEAMLOOM.md)。

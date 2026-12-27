@@ -1,53 +1,111 @@
 ---
 layout: profile
 ---
-<section class="intro" id="about" aria-labelledby="name">
-      <h1 id="name">贺迎秋 <span>Yingqiu He</span></h1>
-      <p class="position">博士研究生 · 宇宙学与天体物理 <span>SOKENDAI / 高能加速器研究机构（KEK）</span></p>
-      <p class="research-keywords" aria-label="研究关键词">宇宙学随机场 · 非高斯几何与拓扑统计理论</p>
-      <div class="intro-links">
-        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-        <a href="{{ '/assets/documents/CV-贺迎秋.pdf' | relative_url }}">简历 <span>PDF ↗</span></a>
-      </div>
-    </section>
+<header class="intro" id="about">
+  <h1 id="name">贺迎秋 <span lang="en">Yingqiu He</span></h1>
+  <div class="intro-details">
+    <p>宇宙学与天体物理方向博士研究生</p>
+    <p>综合研究大学院大学（SOKENDAI）<span class="institute">高能加速器研究机构（KEK）</span></p>
+    <p>研究宇宙学随机场的非高斯几何与拓扑统计理论。</p>
+  </div>
+  <div class="intro-links">
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    <a href="{{ '/assets/documents/CV-贺迎秋.pdf' | relative_url }}">个人简历 (PDF)</a>
+  </div>
+</header>
 
-    <section class="section" id="education" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title">教育背景</h2><span lang="en">Education</span></div>
-      <div class="section-content education-timeline">
-        <article class="entry"><p class="date">2024.10 — 至今</p><div><h3>综合研究大学院大学 / 高能加速器研究机构（KEK） <span class="education-location">筑波，日本</span></h3><p>博士研究生 · 粒子与核物理（宇宙学方向）</p><p>导师：Takahiko Matsubara</p><p class="thesis">硕士论文：<a href="{{ '/assets/documents/Yingqiu_MSreport202607.pdf' | relative_url }}">利用临界点统计探测非高斯宇宙场 <span>PDF ↗</span></a></p></div></article>
-        <article class="entry"><p class="date">2020.09 — 2024.06</p><div><h3>浙江工业大学 <span class="education-location">杭州，浙江</span></h3><p>理学学士 · 物理学（光电信息科学与工程方向）</p><p class="thesis">本科论文：<a href="{{ '/assets/documents/BScThesis-heyingqiu.pdf' | relative_url }}">重子声波振荡的理论研究 <span>PDF ↗</span></a></p></div></article>
-      </div>
-    </section>
+<section id="publications" aria-labelledby="work-title">
+  <div class="section-heading work-heading">
+    <h2 id="work-title">学术成果 <span lang="en">Selected work</span></h2>
+    <a href="{{ '/study/' | relative_url }}">学习与研究记录</a>
+  </div>
 
-    <section class="section" id="awards" aria-labelledby="awards-title">
-      <div class="section-heading"><h2 id="awards-title">奖项与资助</h2><span lang="en">Awards & Funding</span></div>
-      <div class="section-content">
-        <article class="entry"><p class="date">2026 — 2029</p><div><h3>JST SPRING 次世代研究者项目</h3><p>博士研究 Fellowship 及研究经费</p></div></article>
-        <article class="entry"><p class="date">2024</p><div><h3>浙江工业大学健行荣誉证书</h3><p>健行学院荣誉生培养项目</p></div></article>
-      </div>
-    </section>
+  <article class="entry" aria-labelledby="paper-title">
+    <p class="date"><time datetime="2026-12">2026.12</time> <span>论文</span></p>
+    {% include selected-paper.html %}
+  </article>
 
-    <section class="section" id="publications" aria-labelledby="work-title">
-      <div class="section-heading"><h2 id="work-title">学术成果</h2><span lang="en">Selected work</span></div>
-      <div class="section-content">
-        <div class="work-group" aria-labelledby="papers-label">
-          <h3 class="group-label" id="papers-label">论文</h3>
-        <p class="paper-citation">Y. He et al., “Validating Non-Gaussian Critical-Point Statistics in Cosmic Fields,” <i lang="en">Physical Review D</i>（2026，已接收）。</p>
-        </div>
-        <div class="work-group" aria-labelledby="conferences-label">
-          <h3 class="group-label" id="conferences-label">会议报告</h3>
-        <article class="entry work-entry"><p class="date">2026.10 · 口头</p><div><h4 lang="en">Perturbative Critical-Point Statistics for Cosmological Inference</h4><p>Filaments in the Multi-scale Universe · Kavli IPMU · <a class="document-link" href="{{ '/assets/documents/slides/202610_filament_conf.pdf' | relative_url }}">Slide</a></p></div></article>
-        <article class="entry work-entry"><p class="date">2025.07 · 海报</p><div><h4 lang="en">Cosmic Topology: Is the Universe Finite?</h4><p>天文・天体物理若手夏の学校 · <a class="document-link" href="{{ '/assets/documents/slides/cosmic_topology_poster.pdf' | relative_url }}">Poster</a></p></div></article>
-        </div>
-        <a class="more-link" href="{{ '/study/' | relative_url }}">更多学习与研究记录 ↗</a>
-      </div>
-    </section>
+  <article class="entry">
+    <p class="date"><time datetime="2026-10">2026.10</time> <span>口头报告</span></p>
+    <div>
+      <h3 lang="en">Perturbative Critical-Point Statistics for Cosmological Inference</h3>
+      <p>Filaments in the Multi-scale Universe, Kavli&nbsp;IPMU
+        <a class="resource" href="{{ '/assets/documents/slides/202610_filament_conf.pdf' | relative_url }}">Slides</a>
+      </p>
+    </div>
+  </article>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">实习与项目经历</h2><span lang="en">Experience</span></div>
-      <div class="section-content">
-        <article class="entry"><p class="date">2026.10 — 至今</p><div><h3>几何迷宫 · GEOMAZE</h3><p>随机几何与拓扑策略解谜游戏 · 微信小游戏</p><p>十五个关卡，融合空间拓扑、双界穿行、机关桥、供电与道路拼图。</p></div></article>
-        <article class="entry"><p class="date">2026.09 — 至今</p><div><h3>少儿科普刊物编辑</h3><p>北京提塔里克文化传媒</p><p>撰写稿件 1 篇，审校图书 1 部。</p></div></article>
-        <article class="entry"><p class="date">2022.10 — 2023.09</p><div><h3>基于光学频率梳的三维成像研究</h3><p>日本电气通信大学 · 短期交换</p><p>导师：Kaoru Minoshima</p></div></article>
-      </div>
-    </section>
+  <article class="entry">
+    <p class="date"><time datetime="2025-07">2025.07</time> <span>海报</span></p>
+    <div>
+      <h3 lang="en">Cosmic Topology: Is the Universe Finite?</h3>
+      <p lang="ja">天文・天体物理若手夏の学校
+        <a class="resource" lang="en" href="{{ '/assets/documents/slides/cosmic_topology_poster.pdf' | relative_url }}">Poster</a>
+      </p>
+    </div>
+  </article>
+</section>
+
+<section id="education" aria-labelledby="education-title">
+  <h2 class="section-heading" id="education-title">教育背景 <span lang="en">Education</span></h2>
+  <article class="entry">
+    <p class="date">2024.10 – 至今</p>
+    <div>
+      <h3>综合研究大学院大学<span class="institute">高能加速器研究机构（KEK）</span> <span class="location">筑波，日本</span></h3>
+      <p>博士研究生，粒子与核物理（宇宙学方向）<span class="advisor">师从 Takahiko Matsubara</span></p>
+      <p>硕士论文　<a href="{{ '/assets/documents/Yingqiu_MSreport202607.pdf' | relative_url }}">利用临界点统计探测非高斯宇宙场&nbsp;(PDF)</a></p>
+    </div>
+  </article>
+  <article class="entry">
+    <p class="date">2020.09 – 2024.06</p>
+    <div>
+      <h3>浙江工业大学 <span class="location">杭州，浙江</span></h3>
+      <p>理学学士，物理学（光电信息科学与工程方向）</p>
+      <p>本科论文　<a href="{{ '/assets/documents/BScThesis-heyingqiu.pdf' | relative_url }}">重子声波振荡的理论研究&nbsp;(PDF)</a></p>
+    </div>
+  </article>
+</section>
+
+<section id="awards" aria-labelledby="awards-title">
+  <h2 class="section-heading" id="awards-title">奖项与资助 <span lang="en">Awards &amp; funding</span></h2>
+  <article class="entry">
+    <p class="date">2026 – 2029</p>
+    <div>
+      <h3>JST SPRING 次世代研究者项目</h3>
+      <p>博士研究 Fellowship 及研究经费</p>
+    </div>
+  </article>
+  <article class="entry">
+    <p class="date">2024</p>
+    <div>
+      <h3>浙江工业大学健行荣誉证书</h3>
+      <p>健行学院荣誉生培养项目</p>
+    </div>
+  </article>
+</section>
+
+<section id="experience" aria-labelledby="experience-title">
+  <h2 class="section-heading" id="experience-title">实习与项目经历 <span lang="en">Experience</span></h2>
+  <article class="entry">
+    <p class="date">2026.10 – 至今</p>
+    <div>
+      <h3>几何迷宫 · GEOMAZE</h3>
+      <p>随机几何与拓扑策略解谜游戏，微信小游戏</p>
+      <p>十五个关卡，融合空间拓扑、双界穿行、机关桥、供电与道路拼图。</p>
+    </div>
+  </article>
+  <article class="entry">
+    <p class="date">2026.09 – 至今</p>
+    <div>
+      <h3>少儿科普刊物编辑</h3>
+      <p>北京提塔里克文化传媒，撰写稿件 1 篇，审校图书 1 部。</p>
+    </div>
+  </article>
+  <article class="entry">
+    <p class="date">2022.10 – 2023.09</p>
+    <div>
+      <h3>基于光学频率梳的三维成像研究</h3>
+      <p>日本电气通信大学，短期交换<span class="advisor">师从 Kaoru Minoshima</span></p>
+    </div>
+  </article>
+</section>
