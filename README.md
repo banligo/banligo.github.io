@@ -11,7 +11,6 @@ Yingqiu 的个人网站，使用 Jekyll 构建。
 - 首页的打印样式在 `assets/css/profile.css` 的 `@media print` 中。
 - `/study/` 为详细学习与研究记录；`/about.html` 跳转到首页个人介绍。
 - `assets/documents/CV-贺迎秋.pdf`：公开简历；替换同名文件即可更新。
-- `/seamshift/`：几何迷宫（Geometry Maze），十五关机关、道路拼图与拓扑解谜游戏，入口位于首页“实习与项目经历”；开发、测试和数学规则见 [游戏说明](README-SEAMLOOM.md)。
 
 ## Diary 入口与更新
 
@@ -42,4 +41,4 @@ bundle exec jekyll serve --host 127.0.0.1
 
 修改完成后，提交并推送到公开仓库的 `master` 分支，GitHub Pages 会重新构建网站。
 
-首页暂时下线：`_config.yml` 的 `exclude` 中加入了 `/index.html`，构建不会发布根首页，根地址由 `404.html` 返回 404；`/seamshift/` 游戏照常发布。恢复首页时删除这一条排除配置即可，首页源码未删除。
+首页暂时下线：`_config.yml` 的 `exclude` 中加入了 `/index.html`，构建不会发布根首页，根地址由 `404.html` 返回 404。恢复首页时删除这一条排除配置即可，首页源码未删除。

@@ -17,6 +17,6 @@ layout: none
   <main class="wrap">
 {{ content }}
   </main>
-  <footer class="site-footer wrap"><span><a class="diary-door" href="{{ '/diary/' | relative_url }}" aria-label="个人记录" rel="nofollow">©</a> {{ 'now' | date: '%Y' }} 贺迎秋</span><span>筑波，日本</span></footer>
+  <footer class="site-footer wrap"><span><a class="diary-door" href="{{ '/diary/' | relative_url }}" aria-label="个人记录" rel="nofollow">©</a> {% if page.url == '/' or page.url == '/index.html' %}{% assign study_year = 'now' | date: '%Y' %}<a class="diary-door" data-study-entry="kikibiyori" href="{{ '/kikibiyori/' | relative_url }}" aria-label="聴日和 · 日语与法语" rel="nofollow">{{ study_year | slice: 0, 2 }}</a>{{ study_year | slice: 2, 2 }}{% else %}{{ 'now' | date: '%Y' }}{% endif %} 贺迎秋</span><span>筑波，日本</span></footer>
 </body>
 </html>

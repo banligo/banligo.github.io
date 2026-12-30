@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>法语 · 聴日和</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="fr.css?v=11">
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav aria-label="语言"><a href="./">日语</a><a aria-current="page" href="#">法语</a>
+      <button id="notes" hidden aria-pressed="false">隐藏中文</button><button id="alphabet" aria-haspopup="dialog"><strong>Aa</strong> 字母发音</button>
+    </nav>
+    <div id="path" hidden></div>
+    <div id="panes" role="group" aria-label="小节内容" hidden></div>
+  </div>
+</header>
+<main class="wrap" id="page">
+  <div id="library"></div>
+  <div id="reader" hidden>
+    <div id="lessons"></div>
+    <div id="related"></div>
+  </div>
+  <details class="source" hidden>
+    <summary>教材与原声 · Français interactif</summary>
+    <p>得州大学奥斯汀分校，COERLL / LAITS。本节将第 1 章的问候语和访谈片段编排成分角色练习。A、B 代表对话角色，同一角色的原声可能来自不同说话人。语法中的正式问答保留了 Stéphanie 的连续采访原声。字母读音来自教材语音导论。</p>
+    <p><a href="https://laits.utexas.edu/fi/fiaudio/chapitre-01-salutations-greetings-005/">第 1 章 · Salutations</a>　<a href="https://media.la.utexas.edu/fi/aud/voc/005.mp3">问候语录音</a><br>
+    <a href="https://laits.utexas.edu/fi/html/pho/00/">字母表 · L’alphabet</a>　<a href="https://media.la.utexas.edu/fi/aud/pho/001.mp3">字母录音</a></p>
+    <p>第 1 章访谈<br>
+    <a href="https://www.laits.utexas.edu/fi/fivideo/chapitre-01-interviews-les-fran%C3%A7ais-%C3%A0-austin-st%C3%A9phanie-je-me-pr%C3%A9sente/">Stéphanie</a> ·
+    <a href="https://www.laits.utexas.edu/fi/fivideo/chapitre-01-interviews-les-fran%C3%A7ais-%C3%A0-austin-franck-je-me-pr%C3%A9sente/">Franck</a> ·
+    <a href="https://www.laits.utexas.edu/fi/fivideo/chapitre-01-interviews-les-fran%C3%A7ais-%C3%A0-austin-virginie-je-me-pr%C3%A9sente/">Virginie</a><br>
+    语法参考 <a href="https://laits.utexas.edu/tex/pd/pro4.html">Tex’s French Grammar · 重读人称代词</a></p>
+    <p>发音讲解参考教材的<a href="https://laits.utexas.edu/fi/html/pho/02.html">拼写与读音</a>、<a href="https://laits.utexas.edu/fi/html/pho/04.html">法语 r</a>、<a href="https://laits.utexas.edu/fi/html/pho/05.html">词尾辅音</a>、<a href="https://laits.utexas.edu/fi/html/pho/10.html">鼻音</a>和<a href="https://laits.utexas.edu/fi/html/pho/11.html">轻读与省略的 e</a>。音标按常见的完整读法标注，录音里轻读的音节有时会缩短或省略。中文近似音只用来找口形，跟读以录音为准。</p>
+    <p>素材按 <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> 许可使用。原声经分段、调音量，单词取自连续语流，放慢播放便于分辨。中文释义与口形提示由本站编写。</p>
+  </details>
+</main>
+<div id="bar" hidden>
+  <div class="wrap controls">
+    <button id="speed" aria-label="切换语速，当前原速">1×</button>
+    <button id="chain"></button>
+    <button id="loop" aria-pressed="false">单句循环</button>
+  </div>
+</div>
+<dialog id="letters" aria-labelledby="abcTitle">
+  <div class="sheetTitle"><h2 id="abcTitle">法语字母表</h2><button id="close" aria-label="关闭字母表">×</button></div>
+  <p>点字母听原声。斜线里的音标表示字母单独念时的读音，在单词里读法可能不同。</p>
+  <div id="grid" class="letterGrid"></div>
+  <div id="letterNote" aria-live="polite"></div>
+  <button id="allLetters"></button>
+</dialog>
+<div id="error" hidden role="alert">原声未能播放。<button id="retry">重新播放</button>　<a href="fr/dialogue.mp3" target="_blank">打开完整对话</a></div>
+<audio id="voice" playsinline preload="none"></audio>
+<script src="french-data.js?v=11"></script>
+<script async src="fr-voice.js?v=11"></script>
+<script src="fr.js?v=11"></script>
+</body></html>
